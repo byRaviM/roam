@@ -28,5 +28,6 @@ Nothing has run on a real phone. Try these there first:
 
 ## Next steps
 
-1. The owner installs the app, imports the regions from AdventureLog and picks a backup file.
-2. Fix what turns up on the phone.
+1. The owner publishes release `v1.0.0` with the APK, and makes the repository public. Until then the install link in the README leads nowhere.
+2. The owner installs the app, imports the regions from AdventureLog and picks a backup file.
+3. Fix what turns up on the phone.

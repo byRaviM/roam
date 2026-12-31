@@ -7,10 +7,10 @@
   <img src="docs/pictures/hero-wide-moving.webp" width="100%" alt="A burgundy passport opens on an engraved globe. Stamps for France, Japan and Morocco land on the pages, with a dashed one for Iceland in 2027. Roam: a passport for everywhere you have been, kept on your phone. 250 countries, 5,348 regions, no internet access, Android 8 and newer.">
 </picture>
 
-<a href="#install"><img src="docs/pictures/tab-install.webp" width="23%" alt="Install"></a>
-<a href="#how-it-works"><img src="docs/pictures/tab-how.webp" width="23%" alt="How it works"></a>
-<a href="#docs"><img src="docs/pictures/tab-docs.webp" width="23%" alt="Docs"></a>
-<a href="#build-it-yourself"><img src="docs/pictures/tab-build.webp" width="23%" alt="Build it"></a>
+<a href="#install"><img src="docs/pictures/tab-install.webp" width="170" alt="Install"></a>
+<a href="#how-it-works"><img src="docs/pictures/tab-how.webp" width="170" alt="How it works"></a>
+<a href="#docs"><img src="docs/pictures/tab-docs.webp" width="170" alt="Docs"></a>
+<a href="#build-it-yourself"><img src="docs/pictures/tab-build.webp" width="170" alt="Build it"></a>
 
 </div>
 
@@ -22,7 +22,7 @@ Roam is an Android app for keeping track of the places you have been and the one
   <source media="(max-width: 700px)" srcset="docs/pictures/screens-1-narrow.webp">
   <img src="docs/pictures/screens-1-wide.webp" width="100%" alt="Three screens. Globe: visited countries filled with ink and planned ones ringed in red. Flags: all 250 countries by continent, with a stamp around the collected ones. Country: Japan with stamps for April 2024 and 2017, and a checklist of 47 regions.">
 </picture>
-
+<br><br>
 <picture>
   <source media="(max-width: 700px)" srcset="docs/pictures/screens-2-narrow.webp">
   <img src="docs/pictures/screens-2-wide.webp" width="100%" alt="Plans: a wishlist with Iceland in 73 days, Vietnam, Peru and New Zealand. Stats: countries per year and per continent. Backup: automatic backup, restore and import. Below them, the countdown widget in two sizes.">
@@ -36,12 +36,12 @@ Roam is an Android app for keeping track of the places you have been and the one
   <source media="(max-width: 700px)" srcset="docs/pictures/trip-narrow.webp">
   <img src="docs/pictures/trip-wide.webp" width="100%" alt="A trip in four steps. Wish for it: add a country with no date. Give it a date: a year, a month or a day. Watch it get closer: the widget counts down. Stamp it: once the date has passed, Roam asks if you went.">
 </picture>
-
+<br><br>
 <picture>
   <source media="(max-width: 700px)" srcset="docs/pictures/data-narrow.webp">
   <img src="docs/pictures/data-wide.webp" width="100%" alt="Your travels are one file, travels.json. In come a regions import from AdventureLog, or a Roam backup. Out goes a copy to a backup file you pick, again after every change. The widget reads the same file. Roam has no internet permission.">
 </picture>
-
+<br><br>
 <picture>
   <source media="(max-width: 700px)" srcset="docs/pictures/globe-narrow.webp">
   <img src="docs/pictures/globe-wide.webp" width="100%" alt="The globe in four steps. A map where each pixel holds a country number, the same map in your colours, that map engraved on a ball, and dashed rings around planned countries.">
