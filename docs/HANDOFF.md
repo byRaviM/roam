@@ -6,14 +6,14 @@ Last updated: 31 December 2026. Version 1.0.0.
 
 Everything planned for the first version is built: globe, flags, regions, dated visits, wishlist, stats, countdown widget, backup, and the AdventureLog import. All 27 automated tests pass, and the release `v1.0.0` is out with a signed APK. The repository is public.
 
+## Tested on a phone
+
+On 31 December 2026 the owner checked version 1.0.0 on their Android phone. The globe, the backup to Google Drive, the import from AdventureLog and the countdown widget all work.
+
 ## Not tested yet
 
-Nothing has run on a real phone. Try these there first:
-
-- The globe: turning, pinching, tapping a country, and how smooth it is. The shader has only run in a desktop browser.
-- Picking a Google Drive file for the backup, making a change, and seeing the file's time change in Drive.
-- Importing a real AdventureLog zip. The tests use a small one made by hand.
-- The widget on the phone's own home screen, at several sizes and across midnight.
+- Other phones, tablets and older Android versions, down to Android 8.
+- The widget's number changing at midnight, and restoring a backup on a second phone. Both are only covered by code and automated tests in part.
 
 ## Decisions
 
@@ -29,5 +29,5 @@ Nothing has run on a real phone. Try these there first:
 
 ## Next steps
 
-1. The owner installs the app, imports the regions from AdventureLog and picks a backup file.
-2. Fix what turns up on the phone.
+1. Fix what turns up in daily use or in GitHub issues.
+2. Consider a listing on F-Droid.

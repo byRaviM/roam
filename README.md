@@ -71,7 +71,7 @@ Roam is a free and open source Android app that keeps track of the countries and
 > **Coming from AdventureLog?** On your AdventureLog website, open **Settings**, then **Backup & Restore**, and tap **Download Backup**. In Roam, tap the cloud button, then **Import AdventureLog backup**, and choose that zip. Your visited regions are added to what is already there. Visit dates are not in Roam's import, so add those by tapping a country.
 
 > [!NOTE]
-> Version 1.0.0 has passed its automated tests, but it is new on real phones. [What still needs a try on a phone](docs/HANDOFF.md#not-tested-yet) is written down. Found something? [Open an issue](../../issues).
+> Version 1.0.0 passes its automated tests and works on the maintainer's phone. [What is still untested](docs/HANDOFF.md#not-tested-yet) is written down. Found something? [Open an issue](../../issues).
 
 ## Questions
 
