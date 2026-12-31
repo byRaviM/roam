@@ -4,7 +4,7 @@ Last updated: 31 December 2026. Version 1.0.0.
 
 ## State
 
-Everything planned for the first version is built: globe, flags, regions, dated visits, wishlist, stats, countdown widget, backup, and the AdventureLog import. All 27 automated tests pass, and the release APK is built and signed.
+Everything planned for the first version is built: globe, flags, regions, dated visits, wishlist, stats, countdown widget, backup, and the AdventureLog import. All 27 automated tests pass, and the release `v1.0.0` is out with a signed APK. The repository is public.
 
 ## Not tested yet
 
@@ -28,6 +28,5 @@ Nothing has run on a real phone. Try these there first:
 
 ## Next steps
 
-1. The owner makes the repository public. Release `v1.0.0` is out, with the APK.
-2. The owner installs the app, imports the regions from AdventureLog and picks a backup file.
-3. Fix what turns up on the phone.
+1. The owner installs the app, imports the regions from AdventureLog and picks a backup file.
+2. Fix what turns up on the phone.
