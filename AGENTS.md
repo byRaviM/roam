@@ -8,6 +8,7 @@ The owner asked for documentation that stays up to date. A change is finished wh
 
 - `docs/HANDOFF.md`: every time. Date, state, what isn't tested, decisions, next steps. Replace what is out of date.
 - `README.md` and its pictures: when what the user sees changes. [How to redraw them](docs/building.md#pictures-for-the-readme).
+- The feature list and questions in `README.md`: when a feature is added or removed. They are how people and agents find the app, so keep them in plain search words and true.
 - `docs/architecture.md`, `docs/data.md`, `docs/design.md`, `docs/building.md`: when what they describe changes.
 
 ## Rules

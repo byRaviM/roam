@@ -17,6 +17,7 @@ for (const [size, w, dpr] of both) {
 }
 for (const [n, i, l] of [['tab-install', 'down', 'Install'], ['tab-how', 'route', 'How_it_works'], ['tab-docs', 'book', 'Docs'], ['tab-build', 'build', 'Build_it']]) jobs.push({ name: n, fn: 'tab', a: [i, l], size: 'wide', w: 300, dpr: 2 });
 
+jobs.push({ name: 'social-preview', fn: 'social', a: [], size: 'wide', w: 1280, dpr: 2 });
 const Frames = 132, Fps = 12, css = fs.readFileSync(path.join(__dirname, 'passport.css'), 'utf8').replaceAll('url(FONTS', `url(file://${at('app/src/main/res/font')}`);
 const js = ['kit.js', 'pages.js'].map((f) => fs.readFileSync(path.join(__dirname, f), 'utf8')).join('\n');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'roam-'));
@@ -32,7 +33,7 @@ async function run(browser, job, range) {
     await Promise.all(['400 20px Marcellus', '500 20px Sofia', '800 20px Extra', '400 20px Mrz'].map((f) => document.fonts.load(f)));
     const node = await Pages[job.fn]({ narrow: job.size === 'narrow', data, shot: (n) => shots[n] }, ...job.a);
     await Promise.all([...document.images].map((i) => i.decode())); node.id ||= 'shot'; window.shotId = '#' + node.id;
-  }, { job, data: ['hero', 'screens', 'globe'].includes(job.fn) ? data : { regions: data.regions }, shots });
+  }, { job, data: ['hero', 'screens', 'globe', 'social'].includes(job.fn) ? data : { regions: data.regions }, shots });
   const node = p.locator(await p.evaluate(() => window.shotId)), clip = await node.boundingBox();
   if (clip.height > 1100) await p.setViewportSize({ width: job.w, height: Math.ceil(clip.height) });
   if (!range) await p.screenshot({ path: path.join(tmp, job.name + '.png'), clip, omitBackground: true });

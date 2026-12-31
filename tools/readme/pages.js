@@ -106,6 +106,18 @@ const Pages = {
       <div class="types"><div><div style="border:0;padding:0;font:400 54px/1.1 Marcellus">Marcellus</div><p>Names of places, big numbers, titles</p></div><div><div style="border:0;padding:0;font:600 50px/1.1 Sofia">Sofia Sans</div><p>Everything you read or tap</p></div><div><div style="border:0;padding:0;font:800 58px/1 Extra;letter-spacing:.06em;color:${Blue}">SOFIA SANS EXTRA CONDENSED</div><p>Only inside a stamp</p></div><div><div style="border:0;padding:0;font:400 44px/1.2 Mrz">P&lt;ROAM&lt;&lt;2027</div><p>Share Tech Mono, for machine-readable lines</p></div></div>`), { x: 1252, y: 0, r: 90, strength: .38 });
   },
 
+  /** The card shown when someone shares a link to the repository. Few words, since most apps show it small. */
+  async social({ data }) {
+    const b = el(`<div id="social" class="cover"><div class="page"><div class="words"><h1>Roam</h1><p>A passport for everywhere you’ve been</p><div class="foot">Free, offline and open source, for Android</div></div></div></div>`);
+    document.body.append(b);
+    const p = b.firstElementChild, g = await globe(data, visited, planned), R = 268, cx = 322, cy = 306, side = 2 * R + 20, px = Math.round(side * devicePixelRatio);
+    g.draw(px, px, R * devicePixelRatio, 20, 30, devicePixelRatio * 1.25);
+    g.canvas.style.cssText = `position:absolute;left:${cx - R - 10}px;top:${cy - R - 10}px;width:${side}px`;
+    p.prepend(pattern(1248, 608, { x: cx, y: cy, r: R - 6, strength: .5 }), g.canvas);
+    for (const [x, y, s] of [[1052, 30, stamp('JAPAN', 'APRIL', '2024', { ink: Blue, tilt: -8, size: 180, note: 'VISIT 2' })], [36, 440, stamp('MOROCCO', 'OCTOBER', '2022', { shape: 'oval', ink: Violet, tilt: 7, size: 196 })], [446, 446, stamp('ICELAND', 'MARCH', '2027', { shape: 'hex', ink: Red, tilt: 6, size: 190, dashed: true })]]) { s.style.cssText += `;position:absolute;left:${x}px;top:${y}px`; p.append(s); }
+    return b;
+  },
+
   tab(_, icon, label) { const t = el(`<div class="tab cover">${line(Icon[icon])}${label.replace(/_/g, ' ')}</div>`); document.body.append(t); return t; },
 
   end({ narrow }) {

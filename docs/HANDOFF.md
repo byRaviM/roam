@@ -24,6 +24,7 @@ Nothing has run on a real phone. Try these there first:
 | No internet permission | Backup to Drive works through Android's file picker, without a Google sign-in |
 | Regions are kept | The owner wanted them, and they carry over from AdventureLog |
 | Open source under MIT | The same licence as the code it reuses. The country list stays ODbL |
+| Key features are written as text in the README, not only drawn | Search engines and AI agents can't read the pictures |
 | "Roam" is a working name | Changing the name shown is easy at any time. The ID `com.byravim.roam` has to stay once the app holds real data |
 
 ## Next steps

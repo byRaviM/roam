@@ -10,7 +10,13 @@ def pack(name):
     moving = name.endswith('*')
     name = name.rstrip('*')
     target = f'{out}/{name}.webp'
-    if moving:
+    if name == 'social-preview':  # GitHub takes PNG or JPG under 1 MB, not WebP.
+        target = f'{out}/{name}.jpg'
+        quality = 92
+        while quality == 92 or os.path.getsize(target) > 950_000:
+            Image.open(f'{folder}/{name}.png').convert('RGB').save(target, quality=quality, optimize=True)
+            quality -= 4
+    elif moving:
         frames = [Image.open(f).convert('RGBA') for f in sorted(glob.glob(f'{folder}/{name}-[0-9]*.png'))]
         frames[0].save(target, save_all=True, append_images=frames[1:], duration=int(delay), loop=0, quality=32, method=4, minimize_size=False, allow_mixed=True)
     else:

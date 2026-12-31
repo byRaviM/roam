@@ -14,7 +14,20 @@
 
 </div>
 
-Roam is an Android app for keeping track of the places you have been and the ones you want to see. Countries fill with ink on a globe, every visit leaves a stamp, and your home screen counts the days to the next trip. It works without an account, a server or a connection.
+# Roam: an offline visited countries tracker for Android
+
+Roam is a free and open source Android app that keeps track of the countries and regions you have visited, and the trips you still want to make. Think of a scratch map in the form of a passport: countries fill with ink on a 3D globe, every visit leaves a stamp, and a home screen widget counts the days to your next trip. It works without an account, a server or a connection.
+
+- **Visited countries map:** a globe you can turn, zoom and tap, with visited and planned countries marked
+- **Flag collection:** 250 countries and territories, sorted by continent, with search
+- **Travel log:** a stamp for each visit, with a month and year, a year only, or no date
+- **Regions:** 5,348 states, provinces and other regions to tick off
+- **Travel wishlist:** plans with an exact day, a month, a year, or just someday
+- **Trip countdown widget:** the days until your next trip, on the home screen
+- **Travel statistics:** countries per year and per continent
+- **Private by design:** no internet permission, no account, no ads, no tracking
+- **Backup:** kept up to date in a file you pick, for example in Google Drive
+- **AdventureLog import:** brings your visited regions over
 
 ## What's inside
 
@@ -59,6 +72,20 @@ Roam is an Android app for keeping track of the places you have been and the one
 
 > [!NOTE]
 > Version 1.0.0 has passed its automated tests, but it is new on real phones. [What still needs a try on a phone](docs/HANDOFF.md#not-tested-yet) is written down. Found something? [Open an issue](../../issues).
+
+## Questions
+
+**Does it work without internet?** Yes, always. The map, flags and regions are inside the app, and Android would not let it go online: it has no internet permission. Only the Google Drive app, if you choose to back up there, uses a connection.
+
+**Where is my travel data?** In one small JSON file on your phone. A copy goes to the backup file you pick, and into Android's own backup if that is on. [More about your data](docs/data.md).
+
+**Does it track my location?** No. You add countries and visits yourself.
+
+**Is it on Google Play or F-Droid?** Not now. Install it from the [releases page](../../releases/latest).
+
+**Is there an iPhone or web version?** No, only Android 8 and newer.
+
+**Can it plan routes or keep a photo journal?** No. Roam keeps countries, regions, visits and plans. For a self-hosted journal with places, photos and trips, look at [AdventureLog](https://github.com/seanmorley15/AdventureLog).
 
 ## Docs
 

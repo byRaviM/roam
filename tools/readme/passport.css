@@ -116,6 +116,14 @@ figcaption { margin-top: 22px; color: #525779; } figcaption h3 { font-size: 38px
 .types { display: grid; grid-template-columns: 1fr 1fr; gap: 30px 50px; margin-top: 46px; } .types div { border-top: 1.5px solid #C9C4E0; padding-top: 16px; } .types p { font-size: 22px; }
 .narrow .inks { grid-template-columns: repeat(3, 1fr); } .narrow .types { grid-template-columns: 1fr; }
 
+/* Social preview */
+#social { width: 1280px; height: 640px; padding: 16px; }
+#social .page { height: 100%; border-radius: 24px; }
+#social .words { position: absolute; left: 672px; top: 142px; width: 560px; }
+#social h1 { font-size: 172px; line-height: 1; margin-left: -9px; letter-spacing: -.01em; }
+#social p { font: 400 54px/1.12 Marcellus; text-wrap: balance; color: #232659; margin-top: 16px; }
+#social .foot { font: 650 30px/1.2 Sofia; margin-top: 34px; color: #5B1429; white-space: nowrap; }
+
 /* Tabs and the back cover */
 .tab { width: 300px; height: 92px; border-radius: 20px; position: relative; color: #ECCA86; font: 700 27px Sofia; display: flex; gap: 13px; align-items: center; justify-content: center; }
 .tab::before { content: ""; position: absolute; inset: 6px; border: 1.8px solid #ECCA86; border-radius: 15px; opacity: .75; }

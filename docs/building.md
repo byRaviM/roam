@@ -45,4 +45,6 @@ node tools/readme/build.js          # everything, about two minutes
 node tools/readme/build.js trip-wide trip-narrow    # or only some
 ```
 
+`social-preview.jpg` is the card GitHub shows when someone shares a link. After a change, upload it again under Settings > General > Social preview.
+
 Each picture has a wide version for a computer and a narrow one for a phone. The words are in `pages.js`, so change them there when the app changes, and update the matching `alt` text in the README.
