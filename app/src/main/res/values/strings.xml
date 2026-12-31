@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Roam</string>
+    <string name="widget_name">Next trip</string>
+    <string name="widget_description">Days until your next planned trip</string>
+</resources>
